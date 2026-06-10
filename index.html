@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroPulse — Agricultura Familiar no Paraná</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <button id="a11y-btn" aria-label="Opções de acessibilidade" aria-expanded="false" title="Acessibilidade">
+    Acessibilidade
+  </button>
+
+  <div id="a11y-panel" role="dialog" aria-label="Painel de acessibilidade">
+    <h3>Acessibilidade</h3>
+    <div class="a11y-opcao">
+      <span class="label">Alto contraste</span>
+      <label class="interruptor">
+        <input type="checkbox" id="toggle-contrast" />
+        <span class="trilha"></span>
+      </label>
+    </div>
+    <div class="a11y-opcao">
+      <span class="label">Texto grande</span>
+      <label class="interruptor">
+        <input type="checkbox" id="toggle-large" />
+        <span class="trilha"></span>
+      </label>
+    </div>
+    <div class="a11y-opcao">
+      <span class="label">Reduzir animações</span>
+      <label class="interruptor">
+        <input type="checkbox" id="toggle-motion" />
+        <span class="trilha"></span>
+      </label>
+    </div>
+  </div>
+
+  <nav>
+    <a class="nav-logo" href="#">
+      <span class="folha">🌿</span>
+      Agro<span>Pulse</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#">Início</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#dados">Dados</a></li>
+      <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+    </ul>
+    <div class="nav-ctas">
+      <a href="#dados" class="btn btn-contorno">Explorar Dados</a>
+      <a href="#impacto" class="btn btn-verde">Acompanhar Impacto</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <video class="hero-fundo" autoplay muted loop playsinline>
+      <source src="fundo.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-sobreposicao"></div>
+    <div class="hero-granulado"></div>
+
+    <div class="hero-conteudo">
+      <div class="hero-badge">
+        <span class="ponto"></span>
+        Agricultura Familiar
+      </div>
+      <h1 class="hero-titulo">
+        <span class="linha1">Agricultura Familiar</span>
+        <span class="linha2">No Paraná</span>
+      </h1>
+      <p class="hero-descricao">
+        Dados reais, histórias que inspiram e impacto que transforma o campo e as comunidades.
+      </p>
+      <div class="hero-botoes">
+        <a href="#dados" class="btn btn-verde">Explorar Dados Reais →</a>
+        <a href="#sobre" class="btn btn-verde-contorno">Conhecer o Projeto ▶</a>
+      </div>
+      <div class="hero-fontes">
+        <span class="rotulo">Fonte de dados:</span>
+        <div class="logos-fontes">
+          <span class="logo-fonte">IBGE</span>
+          <span class="logo-fonte">EMBRAPA</span>
+          <span class="logo-fonte">IPARDES</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="indicador-rolagem" aria-hidden="true">
+      <span>Rolar</span>
+      <div class="seta-rolagem"></div>
+    </div>
+  </section>
+
+  <div class="barra-stats" id="stats" role="region" aria-label="Indicadores principais">
+    <div class="item-stat">
+      <div class="numero-stat">
+        <span class="contador destaque" data-alvo="229000">0</span>
+        <span class="destaque">+</span>
+      </div>
+      <div class="rotulo-stat">Propriedades<br>familiares</div>
+    </div>
+    <div class="item-stat">
+      <div class="numero-stat">
+        <span class="contador" data-alvo="75" data-sufixo="%">0</span>
+      </div>
+      <div class="rotulo-stat">Dos empreendimentos<br>rurais</div>
+    </div>
+    <div class="item-stat">
+      <div class="numero-stat">
+        <span class="contador destaque" data-alvo="399">0</span>
+      </div>
+      <div class="rotulo-stat">Municípios<br>paranaenses</div>
+    </div>
+    <div class="item-stat">
+      <div class="numero-stat">
+        <span class="destaque">1M</span><span class="destaque">+</span>
+      </div>
+      <div class="rotulo-stat">Dependem de<br>Agricultura Familiar</div>
+    </div>
+  </div>
+
+  <section class="secao-dashboard" id="sobre">
+    <div style="max-width:1100px; margin:0 auto;">
+      <span class="tag-secao">Indicadores Disponíveis</span>
+      <h2 class="titulo-secao">Panorama da Agricultura<br>Familiar no Paraná</h2>
+      <p class="descricao-secao">
+        Explore indicadores de produção agrícola, perfil socioeconômico dos produtores e impacto econômico regional — tudo a partir de dados oficiais do IBGE, EMBRAPA e IPARDES, atualizados e verificados.
+      </p>
+
+      <div class="grade-cards" id="dados">
+        <div class="card">
+          <div class="icone-card verde">🌾</div>
+          <div class="corpo-card">
+            <div class="meta-card">Produção · 399 municípios</div>
+            <div class="titulo-card">Produção Agrícola</div>
+            <div class="desc-card">
+              Séries históricas de volume produzido, área colhida e rendimento médio por cultura — grãos, hortifrutigranjeiros, culturas permanentes e agroecológicas. Filtros por mesorregião e safra.
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="icone-card roxo">👨‍🌾</div>
+          <div class="corpo-card">
+            <div class="meta-card">Perfil · 229 mil propriedades</div>
+            <div class="titulo-card">Perfil dos Produtores</div>
+            <div class="desc-card">
+              Distribuição por faixa etária, gênero, escolaridade e tamanho da propriedade. Taxas de acesso ao PRONAF, assistência técnica e integração com cooperativas — cruzados com indicadores de renda familiar.
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="icone-card dourado">📈</div>
+          <div class="corpo-card">
+            <div class="meta-card">Economia · Impacto Regional</div>
+            <div class="titulo-card">Indicadores Econômicos</div>
+            <div class="desc-card">
+              Valor Bruto de Produção, participação no PIB municipal, volume comercializado via PAA e PNAE, e variação anual do custo de produção — com comparativos estaduais e nacionais.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao-sustentabilidade" id="sustentabilidade">
+    <div class="interior-sustentabilidade">
+      <div class="visual-sustentabilidade">
+        <img
+          src="sustentabilidade.jpg"
+          alt="Alimentos naturais da agricultura familiar"
+        />
+      </div>
+      <div>
+        <span class="tag-secao">Sustentabilidade</span>
+        <h2 class="titulo-secao">Campo vivo,<br>futuro verde</h2>
+        <p class="descricao-secao">
+          A agricultura familiar paranaense lidera práticas agroecológicas no Brasil. Monitoramos indicadores de uso sustentável do solo, biodiversidade, consumo de água e certificações orgânicas — porque o futuro do Paraná começa no campo.
+        </p>
+        <div style="margin-top:28px;">
+          <a href="#" class="btn btn-verde" style="font-size:0.9rem;">Ver Indicadores de Sustentabilidade →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao-impacto" id="impacto">
+    <span class="tag-secao">Acompanhe o Impacto</span>
+    <h2 class="titulo-secao">Transformação começa<br>com informação</h2>
+    <p class="descricao-secao">
+      Junte-se a pesquisadores, gestores públicos e cidadãos que usam dados abertos para fortalecer a agricultura familiar no Paraná.
+    </p>
+    <div class="botoes-impacto">
+      <a href="#dados" class="btn btn-verde" style="font-size:0.93rem; padding:14px 30px;">Explorar Dados Reais →</a>
+    </div>
+  </section>
+
+  <footer id="rodape">
+    <div class="marca">Agro<span>Pulse</span></div>
+    <ul class="links-rodape">
+      <li><a href="#">Início</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#dados">Dados</a></li>
+      <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+    </ul>
+    <span class="direitos">© 2026 AgroPulse. Dados: IBGE, EMBRAPA, IPARDES.</span>
+  </footer>
+
+  <div class="creditos-midia">
+    Imagens e vídeos por <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a> e <a href="https://pixabay.com" target="_blank" rel="noopener">Pixabay</a>.
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
